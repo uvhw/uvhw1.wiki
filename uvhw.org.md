@@ -83,7 +83,8 @@ NODES DISTRIBUTION BY USER AGENTS
 79. Classic:1.3.4 (1)
 80. Classic:1.2.0 (1)
 81. Satoshi:1.14.5 (1)
-82. CKCoind:22.0.0 (1
+82. CKCoind:22.0.0 (1)
+
 Author: Vu Thi Tra My (uvhwuvhw@gmail.com)
 Creator: Vu Thi Tra My
 bitcoin:1GwvLW9qJ8uaYjew3cFvPiqxViWhuU1pKT-BTC
